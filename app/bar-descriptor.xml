@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<qnx xmlns="http://www.qnx.com/schemas/application/1.0">
+    <id>com.example.BarInstaller</id>
+    <asset path="assets/main.qml">assets/main.qml</asset>
+    <asset path="icons/icon86.png">icon86.png</asset>
+    <asset path="icons/icon90.png">icon90.png</asset>
+    <asset path="icons/icon96.png">icon96.png</asset>
+    <asset path="icons/icon110.png">icon110.png</asset>
+    <asset path="icons/icon114.png">icon114.png</asset>
+    <asset path="icons/icon144.png">icon144.png</asset>
+    <asset path="lib/libgcc_s.so.1" type="Qnx/Elf">lib/libgcc_s.so.1</asset>
+    <configuration name="Device-Release">
+       <platformArchitecture>armle-v7</platformArchitecture>
+       <asset path="barinstaller" entry="true" type="Qnx/Elf">barinstaller</asset>
+    </configuration>
+    <name>BAR Installer</name>
+    <versionNumber>1.0.0</versionNumber>
+    <buildId>1</buildId>
+    <description>On-device BAR package installer</description>
+    <author>Custom Firmware</author>
+    <authorId>gYAAgNpMbwE-hW4khx0h8BidUeI</authorId>
+    <initialWindow>
+      <autoOrients>true</autoOrients>
+      <systemChrome>none</systemChrome>
+    </initialWindow>
+    <icon>
+      <image>icon86.png</image>
+      <image>icon90.png</image>
+      <image>icon96.png</image>
+      <image>icon110.png</image>
+      <image>icon114.png</image>
+      <image>icon144.png</image>
+    </icon>
+    <permission system="true">run_native</permission>
+    <permission>access_shared</permission>
+    <permission>access_internet</permission>
+    <env var="LD_LIBRARY_PATH" value="app/native/lib:/usr/lib/qt4/lib"/>
+    <env var="LD_BIND_NOW" value="1"/>
+</qnx>
